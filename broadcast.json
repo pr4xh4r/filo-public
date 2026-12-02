@@ -1,0 +1,24 @@
+{
+  "broadcast": {
+    "id": "broadcast_welcome_01",
+    "title": "Welcome to Filo",
+    "message": "Your personal zero-knowledge cloud storage is ready. Files in encrypted spaces are protected on-device with AES-256-GCM before being saved in your private Telegram channel.",
+    "action_title": "Release Notes",
+    "action_url": "https://github.com/pr4xh4r/filo-public/releases",
+    "is_dismissible": true,
+    "priority": "normal",
+    "published_at": 1732500000000
+  },
+  "update": {
+    "latest_version": "1.0.7",
+    "title": "Filo v1.0.7",
+    "changelog": [
+      "Parallel chunk streaming and upload resilience",
+      "Rolling encrypted index snapshots in your vault channel",
+      "QR code vault pairing between devices",
+      "Folder upload preserving nested directories"
+    ],
+    "download_url": "https://github.com/pr4xh4r/filo-public/releases",
+    "is_mandatory": false
+  }
+}

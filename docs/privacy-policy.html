@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Filo</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #faf9f6; --fg: #18181b; --muted: #52525b; --card: #ffffff; --border: #e4e4e7; --accent: #0f766e; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0f1115; --fg: #f4f4f5; --muted: #a1a1aa; --card: #181b22; --border: #27272a; --accent: #2dd4bf; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.9rem; margin-bottom: 4px; }
+    h2 { font-size: 1.2rem; margin-top: 28px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h3 { font-size: 1.02rem; margin-top: 18px; }
+    p, li { color: var(--muted); }
+    strong { color: var(--fg); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">&larr; Filo Home</a></p>
+    <h1>Privacy Policy for Filo</h1>
+    <p class="meta">Last Updated: December 2, 2026</p>
+
+    <h2>1. Introduction &amp; Core Principle</h2>
+    <p>Filo ("we", "our", or "the App") is committed to user privacy. Our foundational architecture is <strong>zero-knowledge and client-side</strong>:</p>
+    <ul>
+      <li><strong>We do not operate application backend servers.</strong></li>
+      <li><strong>We do not store your files, encryption keys, or vault metadata.</strong></li>
+      <li><strong>We do not embed advertising SDKs or third-party behavioral analytics.</strong></li>
+    </ul>
+    <p>Everything you store in your Filo vault remains exclusively on your personal device and in your own private Telegram channel.</p>
+
+    <h2>2. Information We Do NOT Collect</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect or store your name, email address, or phone number on developer-operated servers.</li>
+      <li>We do <strong>not</strong> collect your file names, folder names, file contents, or MIME types.</li>
+      <li>We do <strong>not</strong> collect advertising IDs, precise location data, or usage/click telemetry.</li>
+    </ul>
+
+    <h2>3. How Authentication, Encryption, and Scanning Work</h2>
+    <h3>3.1 Telegram Authentication &amp; Storage</h3>
+    <p>When you authenticate within Filo, the connection is established directly between your device and Telegram's official servers using Telegram's MTProto protocol (TDLib) or the official Telegram Bot API. Your phone number, verification codes, two-factor authentication (2FA) passwords, or Bot Tokens are transmitted directly between your device and Telegram FZ-LLC and are never received, recorded, or intercepted by the developers of Filo.</p>
+
+    <h3>3.2 On-Device Encryption</h3>
+    <p>Before any file or metadata in an encrypted space (<code>filo enc</code>) is uploaded to your Telegram account:</p>
+    <ol>
+      <li>It is encrypted directly on your device using <strong>AES-256-GCM</strong>.</li>
+      <li>The encryption key is derived on-device from your secret passphrase using <strong>Argon2id</strong>.</li>
+      <li>Telegram only receives authenticated ciphertext for encrypted spaces. Telegram cannot view the contents or encrypted metadata of those files. (Files placed in optional Viewable spaces <code>filo view</code> are stored as standard Telegram media for direct Telegram playback.)</li>
+      <li>Your wrapped master key and derived credentials are saved exclusively in your device's hardware-backed secure storage (iOS Keychain / Android Keystore).</li>
+    </ol>
+
+    <h3>3.3 On-Device Camera &amp; QR Code Scanning</h3>
+    <p>If you grant camera permission to scan a QR pairing code or capture media, camera frames are processed locally on your device. On Android, Filo strips Google DataTransport telemetry services (<code>JobInfoSchedulerService</code> and <code>TransportBackendDiscovery</code>) from the application manifest so on-device barcode scanning (<code>mobile_scanner</code>) does not dispatch background usage telemetry.</p>
+
+    <h2>4. Third-Party Services &amp; Network Requests</h2>
+    <p>Filo communicates over the network only with:</p>
+    <ul>
+      <li><strong>Telegram (Telegram FZ-LLC):</strong> Used solely as a user-directed authentication and storage backend. Your use of Telegram is governed by Telegram's own Privacy Policy and Terms of Service. <strong>Filo is an independent software application and is NOT affiliated with, authorized by, sponsored by, or endorsed by Telegram FZ-LLC.</strong></li>
+      <li><strong>GitHub (<code>raw.githubusercontent.com</code> / <code>github.com</code>):</strong> Filo may fetch a static public announcement manifest (<code>broadcast.json</code>) to display release or service notices (in store builds compiled with <code>STORE_BUILD=true</code>, external app-update download prompts are suppressed). When this HTTPS request is made, GitHub/Fastly CDN processes standard HTTP transport metadata (such as your IP address and User-Agent) under GitHub's Privacy Statement. No personal vault data, credentials, or file metadata are included in this request.</li>
+    </ul>
+    <p>Filo does not embed advertising trackers or third-party behavioral analytics SDKs.</p>
+
+    <h2>5. Data Deletion and Portability (GDPR &amp; CCPA Compliance)</h2>
+    <p>You retain total control over your data:</p>
+    <ul>
+      <li><strong>Export All Data:</strong> The app provides an <strong>Export Everything</strong> tool to decrypt and package your stored files into a standard ZIP archive.</li>
+      <li><strong>Delete All Data:</strong> The app provides a <strong>Delete All My Data</strong> feature that permanently erases remote messages in your Telegram vault channel and wipes local databases and secure storage credentials.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Filo does not knowingly collect or solicit data from children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+    <h2>7. Contact</h2>
+    <p>For questions regarding this Privacy Policy, please visit our <a href="support.html">Support Page</a> or <a href="https://github.com/pr4xh4r/filo-public/issues">GitHub Issues</a>.</p>
+  </main>
+</body>
+</html>

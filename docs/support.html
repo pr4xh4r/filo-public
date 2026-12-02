@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Filo</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #faf9f6; --fg: #18181b; --muted: #52525b; --card: #ffffff; --border: #e4e4e7; --accent: #0f766e; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0f1115; --fg: #f4f4f5; --muted: #a1a1aa; --card: #181b22; --border: #27272a; --accent: #2dd4bf; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin-top: 16px; }
+    h1 { font-size: 1.9rem; margin-bottom: 4px; }
+    h2 { font-size: 1.15rem; margin: 0 0 8px; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">&larr; Filo Home</a></p>
+    <h1>Filo Support</h1>
+    <p>Need help with Filo or want to report a bug?</p>
+
+    <div class="card">
+      <h2>Bug Reports &amp; Feature Requests</h2>
+      <p>Open an issue on GitHub to get help or report a bug:</p>
+      <p><a href="https://github.com/pr4xh4r/filo-public/issues">github.com/pr4xh4r/filo-public/issues</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Passphrase &amp; Recovery Reminder</h2>
+      <p>Because Filo uses a zero-knowledge architecture with zero developer servers, developers cannot reset or recover a lost vault passphrase or emergency recovery key.</p>
+    </div>
+
+    <div class="card">
+      <h2>Documentation</h2>
+      <ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-of-service.html">Terms of Service</a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

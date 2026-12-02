@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filo — Zero-Knowledge Personal Cloud Storage</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #faf9f6; --fg: #18181b; --muted: #52525b; --card: #ffffff; --border: #e4e4e7; --accent: #0f766e; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0f1115; --fg: #f4f4f5; --muted: #a1a1aa; --card: #181b22; --border: #27272a; --accent: #2dd4bf; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-top: 20px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.15rem; margin-top: 24px; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+    .badge { display: inline-block; font-size: 0.85rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Zero-Knowledge Personal Cloud</span>
+    <h1>Filo</h1>
+    <p>Personal, client-side encrypted cloud storage and file manager powered by your own Telegram account. Zero developer servers, zero tracking, complete ownership.</p>
+
+    <nav>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+      <a href="https://github.com/pr4xh4r/filo-public/releases">Releases</a>
+    </nav>
+
+    <div class="card">
+      <h2>Core Architecture</h2>
+      <ul>
+        <li><strong>Zero-Knowledge Encryption:</strong> Files and sensitive metadata in encrypted spaces (<code>filo enc</code>) are encrypted on-device with AES-256-GCM before upload.</li>
+        <li><strong>Argon2id Key Derivation:</strong> Keys are derived locally from your passphrase and wrapped in iOS Keychain / Android Keystore.</li>
+        <li><strong>User Data Sovereignty:</strong> No developer servers, no analytics SDKs, and no advertising trackers.</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
