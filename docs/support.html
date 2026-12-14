@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
   <meta id="theme-color-meta" name="theme-color" content="#f2f2f7">
-  <title>Support — Filo</title>
+  <title>Support | Filo</title>
   <link rel="icon" href="assets/images/logo_light.webp">
   <script>
 (function(){try{var t=localStorage.getItem('filo_docs_theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var m=document.getElementById('theme-color-meta');if(m)m.setAttribute('content',t==='dark'?'#000000':'#f2f2f7');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
@@ -24,7 +24,7 @@
       <div class="topbar-right">
         <nav class="nav-group" aria-label="Primary Navigation">
           <a class="nav-link" href="index.html">Home</a>
-          <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
+          <a class="nav-link" href="privacy-policy.html">Privacy</a>
           <a class="nav-link" href="terms-of-service.html">Terms</a>
           <a class="nav-link active" href="support.html">Support</a>
           <a class="nav-link" href="https://github.com/pr4xh4r/filo-public/releases">Releases</a>
@@ -46,10 +46,10 @@
       <div class="mobile-drawer-inner">
         <div class="drawer-group">
           <a class="drawer-link" href="index.html"><span>Home & Downloads</span><span class="drawer-tag">v1.0.7</span></a>
-          <a class="drawer-link" href="privacy-policy.html"><span>Privacy Policy</span><span class="drawer-tag">Zero-Knowledge</span></a>
-          <a class="drawer-link" href="terms-of-service.html"><span>Terms of Service</span><span class="drawer-tag">Legal</span></a>
+          <a class="drawer-link" href="privacy-policy.html"><span>Privacy Policy</span><span class="drawer-tag">Policy</span></a>
+          <a class="drawer-link" href="terms-of-service.html"><span>Terms of Service</span><span class="drawer-tag">Terms</span></a>
           <a class="drawer-link active" href="support.html"><span>Support & Issues</span><span class="drawer-tag">Help</span></a>
-          <a class="drawer-link" href="https://github.com/pr4xh4r/filo-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Binaries &nearr;</span></a>
+          <a class="drawer-link" href="https://github.com/pr4xh4r/filo-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Downloads &nearr;</span></a>
           <a class="drawer-link" href="https://pr4xh4r.github.io/filo-desktop-public/"><span>Filo Desktop</span><span class="drawer-tag">Switch &rarr;</span></a>
         </div>
       </div>
@@ -58,18 +58,18 @@
 
   <main class="container narrow">
     <header class="doc-header">
-      <span class="eyebrow">Support &amp; Troubleshooting</span>
+      <span class="eyebrow">Support</span>
       <h1>Filo Support</h1>
-      <p class="doc-meta">Need help with Filo Mobile (Android &amp; iOS), verifying downloads, or reporting an issue?</p>
+      <p class="doc-meta">Help with Filo Mobile (Android &amp; iOS), checksums, and bug reports.</p>
     </header>
 
     <section class="grid-2">
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">Bug Reports &amp; Issues</h2>
+          <h2 class="card-title">Report a Bug</h2>
           <span class="pill">GitHub Issues</span>
         </div>
-        <p>Report bugs, platform packaging questions, or feature requests cleanly on our public issue tracker:</p>
+        <p>Open a bug report, packaging note, or feature request on our public tracker:</p>
         <div class="cta-row">
           <a class="btn-primary" href="https://github.com/pr4xh4r/filo-public/issues/new/choose">Open an Issue &rarr;</a>
         </div>
@@ -77,41 +77,41 @@
 
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">Passphrase &amp; Recovery Reminder</h2>
-          <span class="pill warn">Zero-Knowledge</span>
+          <h2 class="card-title">Passphrase Reminder</h2>
+          <span class="pill warn">Local Keys Only</span>
         </div>
-        <p>Because Filo operates zero developer servers, nobody can reset or recover a lost vault passphrase or emergency recovery key. Always back up your recovery key and a recent <code>.filobackup</code> file.</p>
+        <p>Because Filo has no backend servers, nobody can reset or recover a forgotten passphrase or lost recovery key. Keep your recovery key and a recent <code>.filobackup</code> export backed up safely.</p>
       </article>
     </section>
 
-    <div class="section-label">Common Troubleshooting &amp; Documentation</div>
+    <div class="section-label">Common Questions &amp; Links</div>
     <section class="grid-2">
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">Mobile Backup, Pairing &amp; Bot API Tips</h2>
+          <h2 class="card-title">Mobile Tips</h2>
         </div>
         <ul>
-        <li><strong>Cloud Index Conflict:</strong> If you ever see a snapshot verification mismatch in Settings &rarr; <strong>Cloud Index Backup</strong>, choose <strong>Replace Cloud Backup</strong> once you verify your current vault is active.</li>
-        <li><strong>Offline Recovery:</strong> Export both your <code>.filobackup</code> index snapshot and recovery key safely before reinstalling or switching phones.</li>
-        <li><strong>iOS Bot Token Mode:</strong> Connect privately via <code>@BotFather</code> Bot Token &amp; private Channel ID when using Bot API mode.</li>
+        <li><strong>Backup Conflicts:</strong> If Settings &rarr; <strong>Cloud Index Backup</strong> warns about an existing snapshot mismatch, confirm your local vault first and tap <strong>Replace Cloud Backup</strong>.</li>
+        <li><strong>Switching Phones:</strong> Export both a <code>.filobackup</code> file and your recovery key before uninstalling or changing devices.</li>
+        <li><strong>iOS Bot API Mode:</strong> Enter your private bot token from <code>@BotFather</code> and private channel ID when connecting via Bot API.</li>
         </ul>
       </article>
 
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">Official Links &amp; Policies</h2>
+          <h2 class="card-title">Links</h2>
         </div>
         <ul>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
           <li><a href="terms-of-service.html">Terms of Service</a></li>
-          <li><a href="https://github.com/pr4xh4r/filo-public/releases">Latest Filo v1.0.7 Releases</a></li>
-          <li><a href="https://pr4xh4r.github.io/filo-desktop-public/">Desktop Companion Page</a></li>
+          <li><a href="https://github.com/pr4xh4r/filo-public/releases">Filo v1.0.7 Releases</a></li>
+          <li><a href="https://pr4xh4r.github.io/filo-desktop-public/">Desktop Page</a></li>
         </ul>
       </article>
     </section>
 
     <footer class="footer">
-      <span>Filo v1.0.7 · Client-Side Zero-Knowledge Storage · Independent client, not affiliated with Telegram FZ-LLC.</span>
+      <span>Filo v1.0.7. Independent app, not affiliated with Telegram FZ-LLC.</span>
       <div class="footer-links">
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-of-service.html">Terms of Service</a>
