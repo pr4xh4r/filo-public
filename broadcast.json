@@ -10,13 +10,13 @@
     "published_at": 1732500000000
   },
   "update": {
-    "latest_version": "1.0.7",
-    "title": "Filo Mobile v1.0.7",
+    "latest_version": "1.0.8",
+    "title": "Filo Mobile v1.0.8",
     "changelog": [
-      "Added Cloud Index Backup conflict prompt when replacing an existing remote vault snapshot",
-      "On-device AES-256-GCM and Argon2id encryption with Android Keystore and iOS Keychain storage",
-      "Resumable chunked uploads, background transfers, and compact screen layout fixes",
-      "Camera QR pairing and Telegram Bot API mode support"
+      "Fullscreen mobile experience with auto-hiding system navigation and status bars",
+      "Auto-hiding soft keyboard on scroll drag, outside tap, and closing search",
+      "Auto-hiding floating bottom dock on downward scroll and keyboard open",
+      "Fixed keyboard inset detection and scroll-bar trigger reliability"
     ],
     "download_url": "https://github.com/pr4xh4r/filo-public/releases",
     "is_mandatory": false
