@@ -4,44 +4,102 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — Filo</title>
-  <style>
-    :root { color-scheme: light dark; --bg: #faf9f6; --fg: #18181b; --muted: #52525b; --card: #ffffff; --border: #e4e4e7; --accent: #0f766e; }
-    @media (prefers-color-scheme: dark) { :root { --bg: #0f1115; --fg: #f4f4f5; --muted: #a1a1aa; --card: #181b22; --border: #27272a; --accent: #2dd4bf; } }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
-    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin-top: 16px; }
-    h1 { font-size: 1.9rem; margin-bottom: 4px; }
-    h2 { font-size: 1.15rem; margin: 0 0 8px; }
-    p, li { color: var(--muted); }
-    a { color: var(--accent); text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-  </style>
+  <link rel="icon" href="assets/images/logo_light.webp">
+  <script>
+(function(){try{var t=localStorage.getItem('filo_docs_theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
+  <link rel="stylesheet" href="assets/filo-site.css">
 </head>
 <body>
-  <main>
-    <p><a href="index.html">&larr; Filo Home</a></p>
-    <h1>Filo Support</h1>
-    <p>Need help with Filo or want to report a bug?</p>
-
-    <div class="card">
-      <h2>Bug Reports &amp; Feature Requests</h2>
-      <p>Open an issue on GitHub to get help or report a bug:</p>
-      <p><a href="https://github.com/pr4xh4r/filo-public/issues">github.com/pr4xh4r/filo-public/issues</a></p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon theme-img-light" src="assets/images/logo_light.webp" alt="Filo logo">
+        <img class="brand-icon theme-img-dark" src="assets/images/logo_dark.webp" alt="Filo logo">
+        <span class="brand-wordmark">filo</span>
+        <span class="beta-pill">MOBILE · BETA</span>
+      </a>
+      <nav class="nav-group" aria-label="Primary Navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-link" href="terms-of-service.html">Terms</a>
+        <a class="nav-link active" href="support.html">Support</a>
+        <a class="nav-link" href="https://github.com/pr4xh4r/filo-public/releases">Releases</a>
+        <a class="nav-link" href="https://pr4xh4r.github.io/filo-desktop-public/">Desktop</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light / dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </nav>
     </div>
+  </header>
 
-    <div class="card">
-      <h2>Passphrase &amp; Recovery Reminder</h2>
-      <p>Because Filo uses a zero-knowledge architecture with zero developer servers, developers cannot reset or recover a lost vault passphrase or emergency recovery key.</p>
-    </div>
+  <main class="container narrow">
+    <header class="doc-header">
+      <span class="eyebrow">Support &amp; Troubleshooting</span>
+      <h1>Filo Support</h1>
+      <p class="doc-meta">Need help with Filo Mobile (Android &amp; iOS), verifying downloads, or reporting an issue?</p>
+    </header>
 
-    <div class="card">
-      <h2>Documentation</h2>
-      <ul>
-        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-        <li><a href="terms-of-service.html">Terms of Service</a></li>
-      </ul>
-    </div>
+    <section class="grid-2">
+      <article class="card">
+        <div class="card-head">
+          <h2 class="card-title">Bug Reports &amp; Issues</h2>
+          <span class="pill">GitHub Issues</span>
+        </div>
+        <p>Report bugs, platform packaging questions, or feature requests cleanly on our public issue tracker:</p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://github.com/pr4xh4r/filo-public/issues/new/choose">Open an Issue &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2 class="card-title">Passphrase &amp; Recovery Reminder</h2>
+          <span class="pill warn">Zero-Knowledge</span>
+        </div>
+        <p>Because Filo operates zero developer servers, nobody can reset or recover a lost vault passphrase or emergency recovery key. Always back up your recovery key and a recent <code>.filobackup</code> file.</p>
+      </article>
+    </section>
+
+    <div class="section-label">Common Troubleshooting &amp; Documentation</div>
+    <section class="grid-2">
+      <article class="card">
+        <div class="card-head">
+          <h2 class="card-title">Mobile Backup, Pairing &amp; Bot API Tips</h2>
+        </div>
+        <ul>
+        <li><strong>Cloud Index Conflict:</strong> If you ever see a snapshot verification mismatch in Settings &rarr; <strong>Cloud Index Backup</strong>, choose <strong>Replace Cloud Backup</strong> once you verify your current vault is active.</li>
+        <li><strong>Offline Recovery:</strong> Export both your <code>.filobackup</code> index snapshot and recovery key safely before reinstalling or switching phones.</li>
+        <li><strong>iOS Bot Token Mode:</strong> Connect privately via <code>@BotFather</code> Bot Token &amp; private Channel ID when using Bot API mode.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2 class="card-title">Official Links &amp; Policies</h2>
+        </div>
+        <ul>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+          <li><a href="https://github.com/pr4xh4r/filo-public/releases">Latest Filo v1.0.7 Releases</a></li>
+          <li><a href="https://pr4xh4r.github.io/filo-desktop-public/">Desktop Companion Page</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>Filo v1.0.7 · Client-Side Zero-Knowledge Storage · Independent client, not affiliated with Telegram FZ-LLC.</span>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="support.html">Support</a>
+        <a href="https://github.com/pr4xh4r/filo-public/releases">Releases</a>
+        <a href="https://pr4xh4r.github.io/filo-desktop-public/">Desktop</a>
+      </div>
+    </footer>
   </main>
+
+  <script src="assets/filo-site.js"></script>
 </body>
 </html>

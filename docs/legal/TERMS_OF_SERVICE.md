@@ -1,10 +1,10 @@
 # Terms of Service for Filo
 
-*Last Updated: December 2, 2026*  
-*Hosted Page: `https://pr4xh4r.github.io/filo-public/terms-of-service.html`*
+*Last Updated: December 14, 2026*  
+*Canonical Hosted URL: `https://pr4xh4r.github.io/filo-public/terms-of-service.html`*
 
 ## 1. Acceptance of Terms
-By downloading, installing, or using Filo (the "App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree with any part of these Terms, you must not use the App.
+By downloading, installing, or using Filo (the "App"), including Filo Android and iOS builds, you agree to be bound by these Terms of Service ("Terms"). If you do not agree with any part of these Terms, you must not use the App.
 
 ---
 
@@ -31,10 +31,10 @@ Filo is built on a **Zero-Knowledge Architecture**.
 
 ---
 
-## 5. Third-Party Platform Policies & Risk Disclosure
+## 5. Third-Party Platform Policies & Distribution Disclosure
 - You acknowledge that your use of Telegram's storage is subject to Telegram's Terms of Service, Acceptable Use Policies, and API limits.
 - Telegram may, at its sole discretion, impose rate limits, file size caps, channel storage policies, or restrict API access. Filo developers are not liable for any disruptions, rate limits, account restrictions, or data loss resulting from Telegram's platform policies or infrastructure outages.
-- Static public announcement metadata (`broadcast.json`) and legal documentation pages are hosted via GitHub (`github.com` / `raw.githubusercontent.com`), and store-distributed builds are governed by the applicable Apple App Store or Google Play Store terms (with external self-update prompts disabled in store builds).
+- Mobile release packages (`.apk`), static announcement metadata (`broadcast.json`), and public distribution pages are hosted via GitHub (`github.com/pr4xh4r/filo-public`, `raw.githubusercontent.com`, `pr4xh4r.github.io/filo-public`), and store-distributed builds are governed by the applicable Apple App Store or Google Play Store terms (with external self-update prompts disabled in `STORE_BUILD=true` builds).
 
 ---
 
