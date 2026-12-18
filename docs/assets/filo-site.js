@@ -76,13 +76,13 @@
     var iosWarn = document.getElementById("ios-hero-warning");
     if (apkCta && iosCta) {
       apkCta.className = "btn-secondary";
-      apkCta.textContent = "Android APK Only (Not for iOS)";
+      apkCta.textContent = "Android Only (Not for iPhone)";
       iosCta.className = "btn-primary";
-      iosCta.textContent = "How to Install on iOS (.ipa)";
+      iosCta.textContent = "How to Install on iPhone";
     }
     if (iosWarn) {
       iosWarn.innerHTML =
-        "<strong>iOS detected:</strong> Android <code>.apk</code> files cannot install on iPhone or iPad, and Safari cannot install <code>.ipa</code> files directly. Tap <strong>How to Install on iOS (.ipa)</strong> above to install free from a PC/Mac using Sideloadly or AltStore.";
+        "<strong>Using an iPhone or iPad?</strong> The Android file won't work on Apple devices. Tap <strong>How to Install on iPhone</strong> above for easy free steps using a Windows PC or Mac.";
     }
   }
 })();
