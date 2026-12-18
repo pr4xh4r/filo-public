@@ -10,15 +10,15 @@
     "published_at": 1732500000000
   },
   "update": {
-    "latest_version": "1.0.8",
-    "title": "Filo Mobile v1.0.8",
+    "latest_version": "1.0.9",
+    "title": "Filo Mobile v1.0.9",
     "changelog": [
-      "Fullscreen mobile experience with auto-hiding system navigation and status bars",
-      "Auto-hiding soft keyboard on scroll drag, outside tap, and closing search",
-      "Auto-hiding floating bottom dock on downward scroll and keyboard open",
-      "Fixed keyboard inset detection and scroll-bar trigger reliability"
+      "Fixed large file upload crashes and memory spikes using disk-backed encrypted chunk streaming",
+      "Added live upload progress tracking, storage space checks, and stronger Telegram rate-limit handling",
+      "Restricted direct APK auto-update prompts strictly to Android devices",
+      "Simplified the mobile website and download pages"
     ],
-    "download_url": "https://github.com/pr4xh4r/filo-public/releases",
+    "download_url": "https://github.com/pr4xh4r/filo-public/releases/tag/v1.0.9",
     "is_mandatory": false
   }
 }
