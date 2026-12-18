@@ -66,4 +66,23 @@
       });
     }
   }
+
+  var ua = navigator.userAgent || "";
+  var isIos = /iPhone|iPad|iPod/i.test(ua) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (isIos) {
+    var apkCta = document.getElementById("apk-download-cta");
+    var iosCta = document.getElementById("ios-guide-cta");
+    var iosWarn = document.getElementById("ios-hero-warning");
+    if (apkCta && iosCta) {
+      apkCta.className = "btn-secondary";
+      apkCta.textContent = "Android APK Only (Not for iOS)";
+      iosCta.className = "btn-primary";
+      iosCta.textContent = "How to Install on iOS (.ipa)";
+    }
+    if (iosWarn) {
+      iosWarn.innerHTML =
+        "<strong>iOS detected:</strong> Android <code>.apk</code> files do not install on iPhone or iPad. Tap <strong>How to Install on iOS (.ipa)</strong> above for TestFlight, Xcode, or AltStore/Sideloadly instructions.";
+    }
+  }
 })();

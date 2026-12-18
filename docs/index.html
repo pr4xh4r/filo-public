@@ -114,15 +114,16 @@
   <main class="container">
     <section class="hero-card">
       <div>
-        <span class="eyebrow">Android &amp; iOS · v1.0.8</span>
+        <span class="eyebrow">Android APK · iOS (Xcode / IPA) · v1.0.8</span>
         <h1 class="editorial-title">Welcome to <span class="handwriting">filo</span></h1>
         <p class="hero-subtitle">Encrypt your files, photos, and documents on your phone and save them inside your own Telegram account.</p>
         <div class="cta-row">
-          <a class="btn-primary" href="https://github.com/pr4xh4r/filo-public/releases/download/v1.0.8/Filo-1.0.8-android.apk">Download APK (v1.0.8)</a>
+          <a id="apk-download-cta" class="btn-primary" href="https://github.com/pr4xh4r/filo-public/releases/download/v1.0.8/Filo-1.0.8-android.apk">Download Android APK (v1.0.8)</a>
+          <a id="ios-guide-cta" class="btn-secondary" href="#ios-install">iOS (.ipa) Guide</a>
           <a class="btn-secondary" href="https://github.com/pr4xh4r/filo-public/releases/tag/v1.0.8">All Releases</a>
         </div>
-        <p class="hero-note">
-          Check the matching <code>.sha256</code> file before sideloading. Using Windows, macOS, or Linux? Open <a href="https://pr4xh4r.github.io/filo-desktop-public/">Filo Desktop &rarr;</a>
+        <p id="ios-hero-warning" class="hero-note">
+          <strong>Android only:</strong> <code>.apk</code> files cannot install on iPhone/iPad (iOS requires a signed <code>.ipa</code> via TestFlight, Xcode, or Sideloadly/AltStore). Check the matching <code>.sha256</code> before sideloading, or open <a href="https://pr4xh4r.github.io/filo-desktop-public/">Filo Desktop &rarr;</a>
         </p>
       </div>
       <div class="hero-art">
@@ -148,12 +149,19 @@
         <pre>sha256sum -c Filo-1.0.8-android.apk.sha256</pre>
       </article>
 
-      <article class="card">
+      <article id="ios-install" class="card">
         <div class="card-head">
-          <h2 class="card-title">iOS &amp; Device Key Storage</h2>
-          <span class="pill">Keychain &amp; Keystore</span>
+          <h2 class="card-title">iOS Package (<code>.ipa</code>)</h2>
+          <span class="pill">IPA · TestFlight / Sideload</span>
         </div>
-        <p>Keys derived from your passphrase stay in Android Keystore or iOS Keychain. On iOS, you can connect through Telegram Bot API mode and QR pairing.</p>
+        <p><strong>Important:</strong> Android <code>.apk</code> files cannot install on iOS. Apple devices require an <code>.ipa</code> package signed via TestFlight/App Store, Xcode (<code>flutter build ipa --release</code>), or sideloaded with AltStore / Sideloadly.</p>
+        <div class="download-links">
+          <div class="download-item">
+            <a href="https://github.com/pr4xh4r/filo-public/releases">Filo iOS IPA (GitHub Releases)</a>
+            <span class="sha">Unsigned IPA · Sideload</span>
+          </div>
+        </div>
+        <p>Keys derived from your passphrase stay in iOS Keychain. On iOS, connect through Telegram Bot API mode and QR pairing.</p>
         <div class="callout">
           <strong>No App Servers</strong>
           Your files and keys move only between your phone and your own private Telegram channel.
@@ -176,7 +184,7 @@
           <h2 class="card-title">Media Folder (<code>filo view</code>)</h2>
           <span class="pill">2 GB / 4 GB Limit</span>
         </div>
-        <p>Keep playable videos and photos in normal Telegram format when you want quick playback inside any Telegram app, sorted into Filo folders.</p>
+        <p>Keep playable videos and photos in normal Telegram format when you want quick playback inside any Telegram app, sorted into Filo folders. On iOS (Bot API mode), unencrypted Viewable files are capped at 20 MB—use <code>filo enc</code> for larger files.</p>
       </article>
     </section>
 
@@ -192,6 +200,6 @@
     </footer>
   </main>
 
-  <script src="assets/filo-site.js?v=1.0.8-1"></script>
+  <script src="assets/filo-site.js?v=1.0.8-2"></script>
 </body>
 </html>
