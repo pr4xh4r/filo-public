@@ -148,7 +148,7 @@
         <ul>
         <li><strong>Backup Conflicts:</strong> If Settings &rarr; <strong>Cloud Index Backup</strong> warns about an existing snapshot mismatch, confirm your local vault first and tap <strong>Replace Cloud Backup</strong>.</li>
         <li><strong>Switching Phones:</strong> Export both a <code>.filobackup</code> file and your recovery key before uninstalling or changing devices.</li>
-        <li><strong>iOS Installation:</strong> <code>.apk</code> files are Android-only and cannot install on iOS. Install on iPhone/iPad via TestFlight/App Store, build/sign from macOS with Xcode (<code>flutter build ipa --release</code>), or re-sign the CI unsigned <code>.ipa</code> artifact using AltStore or Sideloadly.</li>
+        <li><strong>iOS Installation:</strong> <code>.apk</code> files are Android-only and Safari cannot install unsigned <code>.ipa</code> files directly. Download the <code>.ipa</code> from Releases on a Windows PC or Mac, install it onto your iPhone/iPad using <strong>Sideloadly</strong> or <strong>AltStore</strong> (free Apple ID, refresh every 7 days), then trust your developer profile in <strong>Settings &rarr; General &rarr; VPN &amp; Device Management</strong>.</li>
         <li><strong>iOS Bot API Mode:</strong> Enter your private bot token from <code>@BotFather</code> and private channel ID when connecting via Bot API.</li>
         </ul>
       </article>

@@ -82,7 +82,7 @@
     }
     if (iosWarn) {
       iosWarn.innerHTML =
-        "<strong>iOS detected:</strong> Android <code>.apk</code> files do not install on iPhone or iPad. Tap <strong>How to Install on iOS (.ipa)</strong> above for TestFlight, Xcode, or AltStore/Sideloadly instructions.";
+        "<strong>iOS detected:</strong> Android <code>.apk</code> files cannot install on iPhone or iPad, and Safari cannot install <code>.ipa</code> files directly. Tap <strong>How to Install on iOS (.ipa)</strong> above to install free from a PC/Mac using Sideloadly or AltStore.";
     }
   }
 })();

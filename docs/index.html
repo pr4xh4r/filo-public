@@ -114,16 +114,16 @@
   <main class="container">
     <section class="hero-card">
       <div>
-        <span class="eyebrow">Android APK · iOS (Xcode / IPA) · v1.0.8</span>
+        <span class="eyebrow">Android APK · iOS IPA (Free Sideload) · v1.0.8</span>
         <h1 class="editorial-title">Welcome to <span class="handwriting">filo</span></h1>
         <p class="hero-subtitle">Encrypt your files, photos, and documents on your phone and save them inside your own Telegram account.</p>
         <div class="cta-row">
           <a id="apk-download-cta" class="btn-primary" href="https://github.com/pr4xh4r/filo-public/releases/download/v1.0.8/Filo-1.0.8-android.apk">Download Android APK (v1.0.8)</a>
-          <a id="ios-guide-cta" class="btn-secondary" href="#ios-install">iOS (.ipa) Guide</a>
+          <a id="ios-guide-cta" class="btn-secondary" href="#ios-install">iOS (.ipa) Install Guide</a>
           <a class="btn-secondary" href="https://github.com/pr4xh4r/filo-public/releases/tag/v1.0.8">All Releases</a>
         </div>
         <p id="ios-hero-warning" class="hero-note">
-          <strong>Android only:</strong> <code>.apk</code> files cannot install on iPhone/iPad (iOS requires a signed <code>.ipa</code> via TestFlight, Xcode, or Sideloadly/AltStore). Check the matching <code>.sha256</code> before sideloading, or open <a href="https://pr4xh4r.github.io/filo-desktop-public/">Filo Desktop &rarr;</a>
+          <strong>Android only:</strong> <code>.apk</code> files do not install on iPhone/iPad. On iOS, download the <code>.ipa</code> on a Windows PC or Mac and install it free via <a href="https://sideloadly.io/">Sideloadly</a> or <a href="https://altstore.io/">AltStore</a>, or open <a href="https://pr4xh4r.github.io/filo-desktop-public/">Filo Desktop &rarr;</a>
         </p>
       </div>
       <div class="hero-art">
@@ -152,20 +152,21 @@
       <article id="ios-install" class="card">
         <div class="card-head">
           <h2 class="card-title">iOS Package (<code>.ipa</code>)</h2>
-          <span class="pill">IPA · TestFlight / Sideload</span>
+          <span class="pill">Free Sideload · Sideloadly / AltStore</span>
         </div>
-        <p><strong>Important:</strong> Android <code>.apk</code> files cannot install on iOS. Apple devices require an <code>.ipa</code> package signed via TestFlight/App Store, Xcode (<code>flutter build ipa --release</code>), or sideloaded with AltStore / Sideloadly.</p>
+        <p><strong>Note:</strong> iOS does not allow direct <code>.apk</code> or Safari downloads. Install the free unsigned <code>.ipa</code> from a Windows PC or Mac:</p>
+        <ol style="margin: 0 0 12px; padding-left: 18px;">
+          <li>Download the <code>.ipa</code> from <a href="https://github.com/pr4xh4r/filo-public/releases">GitHub Releases</a> on your computer.</li>
+          <li>Connect your iPhone/iPad and install it using <strong>Sideloadly</strong> or <strong>AltStore</strong> with your free Apple ID.</li>
+          <li>On iPhone, open <strong>Settings &rarr; General &rarr; VPN &amp; Device Management</strong> and tap <strong>Trust</strong>.</li>
+        </ol>
         <div class="download-links">
           <div class="download-item">
-            <a href="https://github.com/pr4xh4r/filo-public/releases">Filo iOS IPA (GitHub Releases)</a>
-            <span class="sha">Unsigned IPA · Sideload</span>
+            <a href="https://github.com/pr4xh4r/filo-public/releases">Filo iOS .ipa (GitHub Releases)</a>
+            <span class="sha">Free Apple ID · 7-day refresh</span>
           </div>
         </div>
-        <p>Keys derived from your passphrase stay in iOS Keychain. On iOS, connect through Telegram Bot API mode and QR pairing.</p>
-        <div class="callout">
-          <strong>No App Servers</strong>
-          Your files and keys move only between your phone and your own private Telegram channel.
-        </div>
+        <p>Keys stay in iOS Keychain. Connect via Telegram Bot API mode (<code>@BotFather</code> token + private channel ID) or QR pairing.</p>
       </article>
     </section>
 
@@ -200,6 +201,6 @@
     </footer>
   </main>
 
-  <script src="assets/filo-site.js?v=1.0.8-2"></script>
+  <script src="assets/filo-site.js?v=1.0.8-3"></script>
 </body>
 </html>
